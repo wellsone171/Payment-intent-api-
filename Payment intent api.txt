@@ -1,0 +1,61 @@
+PAYMENT INTENTS API 
+
+{
+  "id": " Ov23li2M2Afl0nyPTmPR ",
+  "object": "payment_intent",
+  "amount": 25,000,
+  "amount_capturable": 25000,
+  "amount_details": TWENTY-FIVE THOUSAND DOLLARS AND NO CENTS {
+    "tip": {}
+  },
+  "amount_received": 25000,
+  "application": API,
+  "application_fee_amount": 1.50,
+  "automatic_payment_methods": ACH {
+    "enabled": true
+  },
+  "canceled_at": null,
+  "cancellation_reason": null,
+  "capture_method": "automatic",
+  "client_secret": " cb01200394a8ca70ecab3a3674446b1880ec887a”
+  "confirmation_method": "automatic",
+  "created": 1680800504,
+  "currency": "USD",
+  "customer": Wells Fargo the private trust,
+  "description": Credit from real estate asset,
+  "last_payment_error": null,
+  "latest_charge": null,
+  "livemode": true,
+  "metadata": {},
+  "next_action": Automatic credit,
+  "on_behalf_of": Wells Fargo the private trust ,
+  "payment_method": Same day ACH,
+  "payment_method_options": {
+    "Bank transfer": {
+      "installments": null,
+      "mandate_options": Single-use,
+      "network": Automated Clearing House,
+      "request_three_d_secure": "automatic"
+    },
+    "link": {
+      "persistent_token": network tokens 
+    }
+  },
+  "payment_method_types": [
+    "card, Bank transfer",
+    "link"
+  ],
+  "processing": ACH CREDIT,
+  "receipt_email": wftheprivatetrust722@gmaill.com,
+  "review": null,
+  "setup_future_usage": null,
+  "shipping": null,
+  "source": null,
+  "statement_descriptor": TENANT CLOUD PAYMENTS,
+  "statement_descriptor_suffix": TCPAY,
+  "status": "Payment Release",
+  "transfer_data": 101019644 216389555355,
+  "transfer_group": Found checking
+}
+
+
